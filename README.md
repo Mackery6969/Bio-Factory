@@ -1,4 +1,12 @@
 # Bio-Factory
+
+> [!IMPORTANT]
+> This is a port of [Bio-Factory](https://github.com/Elenterius/Bio-Factory) maintained by Mackery, made with direct
+> permission from Elenterius and RhinoW.
+>
+> **AI-Generated Code Disclaimer:** Commits made in this port contain AI-generated code. The use of AI applies only to
+> changes made in this port. See [DISCLOSURE](DISCLOSURE) for details.
+
 An official Biomancy addon to provide compatability between it and Create.  
 **Currently in mega-alpha** -- here be dragons! If you want to help test and provide feedback, have any questions about Biomancy or Bio-Factory, or just want to hang out with others in the community, we'd be happy to have you on our <a aria-label="Biomancy Discord" href="https://discord.gg/424awTDdJJ">discord server!  
 <img alt="" src="https://img.shields.io/discord/920005236645572662?logo=discord&logoColor=white&color=5865F2&label=&style=for-the-badge"></a>
